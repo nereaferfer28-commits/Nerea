@@ -1,2 +1,3 @@
 # Nerea
 .............................
+Hola, soy Nerea y esta es mi práctica de GitHub.
